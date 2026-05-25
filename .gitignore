@@ -1,0 +1,11 @@
+# Environments
+venv/
+env/
+__pycache__/
+
+# Databases
+*.db
+tradesim.db
+
+# OS generated files
+.DS_Store
